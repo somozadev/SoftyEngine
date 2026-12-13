@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <!-- The engine: a class library with no game code and no UI dependencies. -->
+    <ItemGroup>
+        <PackageReference Include="SFML.Net" Version="2.6.0" />
+    </ItemGroup>
+
+</Project>
